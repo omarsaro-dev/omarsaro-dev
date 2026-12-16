@@ -1,27 +1,28 @@
-# 💫 About Me:
-🔭 I’m currently working on AI automation projects and full-stack web applications<br>👯 I’m looking to collaborate on AI automation, web development, and open-source projects<br>🤝 I’m looking for help with building scalable AI-powered applications<br>🌱 I’m currently learning Next.js, FastAPI, n8n, and AI automation<br>💬 Ask me about JavaScript, Frontend Development, APIs, n8n, and AI Automation<br>⚡ Fun fact: I started coding by building websites and now I’m exploring how AI can automate real-world workflows
+![Omar Saro — Full-stack development and AI automation in Cairo, Egypt](./assets/profile.svg)
 
+I build web apps in Arabic and English and automate the follow-up, from appointment reminders to lead scoring.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/3moooorh_I) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](www.linkedin.com/in/omar-saro-54381936a) 
+I work with **TypeScript, React and Next.js** on the web, **Python, FastAPI and PostgreSQL** on the backend, and **n8n** to connect them.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=omarsaro-dev&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=omarsaro-dev&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=omarsaro-dev&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+**Open to collaboration** · [LinkedIn](https://www.linkedin.com/in/omar-saro-54381936a) · [All repositories](https://github.com/omarsaro-dev?tab=repositories)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=omarsaro-dev&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+## [Basma · بسمة](https://github.com/omarsaro-dev/Full_patient_system) — Dental booking in Arabic
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=gruvbox)
+Patients can book a dental appointment on an Arabic website or through a Telegram assistant that speaks Egyptian Arabic. Both use the same Supabase database, so a slot booked in one channel is unavailable in the other.
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=omarsaro-dev&limit=5&theme=gruvbox_light&combine_all_yearly_contributions=true)
+The assistant uses Gemini to understand the request, asks for confirmation, then calls a database function to book the slot. An n8n workflow sends reminders the day before the visit.
 
----
-[![](https://komarev.com/ghpvc/?username=omarsaro-dev&icon=0&color=0)](https://visitcount.itsvg.in)
+**[Try Basma](https://fullpatientsystem.vercel.app/)** and choose **تجربة بدون حجز** to explore the booking flow without saving an appointment.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+[Telegram workflow](https://github.com/omarsaro-dev/Full_patient_system/blob/main/n8n/basma-clinic.workflow.json) · [Booking and reminder SQL](https://github.com/omarsaro-dev/Full_patient_system/blob/main/supabase/004_telegram_bot.sql) · [دليل الإعداد بالعربي](https://github.com/omarsaro-dev/Full_patient_system/blob/main/n8n/SETUP-ar.md)
+
+## More projects
+
+| Project | What I built | Explore |
+| --- | --- | --- |
+| [**LeadFlow**](https://github.com/omarsaro-dev/lead-management-system) | A Next.js dashboard that sends new leads to n8n for scoring and stores their priority through a FastAPI backend. | [Dashboard](https://lead-management-system-8jr9.vercel.app/) · [API docs](https://lead-management-system-phi-opal.vercel.app/docs) |
+| [**Wasl**](https://github.com/omarsaro-dev/Wasl) | An English and Arabic agency site that routes inquiries to the team and replies in the visitor’s language. | [Website](https://wasleg.vercel.app/) · [Workflow](https://github.com/omarsaro-dev/Wasl/blob/main/n8n/wasl-contact-workflow.json) |
+| [**RenovaFlow**](https://github.com/omarsaro-dev/renovaflow) | A workspace where contractors track budgets and share progress photos, and customers review changes to the job. | [Website](https://renovaflow-olive.vercel.app/) |
+| [**Moussa**](https://github.com/omarsaro-dev/mohamed-portiflio-mousaa) | An architecture portfolio that turns project inquiries into leads for the studio to follow up on. | [Portfolio](https://mohamedmousaa.vercel.app/) |
+
+You can also explore the source for my [animated portfolio](https://github.com/omarsaro-dev/My-PORTIFLIO) and [NOVA’s lead dashboard](https://github.com/omarsaro-dev/nova-renovations).
