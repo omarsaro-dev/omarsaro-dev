@@ -4,7 +4,7 @@
   <img src="./assets/profile-light.svg" width="100%" alt="Omar Saro — AI Automation &amp; Full-Stack Web · Cairo, Egypt">
 </picture>
 
-[Visit my portfolio](https://omar-mohamed-portfolio-nine.vercel.app)
+[Visit my portfolio](https://omarsaro.vercel.app)
 
 ## About me
 
