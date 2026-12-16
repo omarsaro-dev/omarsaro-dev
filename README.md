@@ -1,27 +1,39 @@
-# 💫 About Me:
-🔭 I’m currently working on AI automation projects and full-stack web applications<br>👯 I’m looking to collaborate on AI automation, web development, and open-source projects<br>🤝 I’m looking for help with building scalable AI-powered applications<br>🌱 I’m currently learning Next.js, FastAPI, n8n, and AI automation<br>💬 Ask me about JavaScript, Frontend Development, APIs, n8n, and AI Automation<br>⚡ Fun fact: I started coding by building websites and now I’m exploring how AI can automate real-world workflows
+# Hi, I'm Omar Saro
 
+**AI automation & full-stack developer based in Egypt.** I build web apps and connect them to n8n workflows and AI agents.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/3moooorh_I) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](www.linkedin.com/in/omar-saro-54381936a) 
+## Featured projects
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=omarsaro-dev&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=omarsaro-dev&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=omarsaro-dev&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+| Project | What it is | Stack |
+|---|---|---|
+| [**Basma**](https://github.com/omarsaro-dev/Full_patient_system) · [Live demo](https://fullpatientsystem.vercel.app/) | Arabic dental clinic booking and dashboard with a Telegram AI assistant | React, Supabase, n8n, Gemini |
+| [**LeadFlow**](https://github.com/omarsaro-dev/lead-management-system) | Lead management API and dashboard with an n8n integration | FastAPI, SQLite, Next.js, n8n |
+| [**RenovaFlow**](https://github.com/omarsaro-dev/renovaflow) | Project, budget and customer-update management for contractors | Next.js, Prisma, PostgreSQL, NextAuth |
+| [**NOVA Renovations**](https://github.com/omarsaro-dev/nova-renovations) | Renovation company website with a lead operations dashboard | Next.js, Supabase, n8n |
+| [**Wasl Agency**](https://github.com/omarsaro-dev/Wasl) | Bilingual (EN/AR) agency website with a contact workflow | Next.js, Tailwind CSS, n8n |
+| [**Mousaa**](https://github.com/omarsaro-dev/mohamed-portiflio-mousaa) | Architecture portfolio with lead capture | Next.js, Three.js, Supabase, n8n |
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=omarsaro-dev&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+## Tech stack
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=gruvbox)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=omarsaro-dev&limit=5&theme=gruvbox_light&combine_all_yearly_contributions=true)
+## Currently
 
----
-[![](https://komarev.com/ghpvc/?username=omarsaro-dev&icon=0&color=0)](https://visitcount.itsvg.in)
+- Building AI automation and full-stack projects
+- Learning Next.js, FastAPI, n8n and AI automation
+- Open to collaborating on automation and web projects
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-saro-54381936a)
+
+![GitHub stats](https://github-readme-stats.shion.dev/api?username=omarsaro-dev&theme=dark&show_icons=true)
