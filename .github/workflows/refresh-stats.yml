@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: profile-statistics
+  cancel-in-progress: false
+
 jobs:
   refresh:
     if: github.repository == 'omarsaro-dev/omarsaro-dev' && github.ref == 'refs/heads/main'
@@ -18,13 +22,7 @@ jobs:
       - name: Fetch and validate all six cards
         run: |
           node scripts/refresh-stats.mjs
-          python3 - <<'PY'
-          from pathlib import Path
-          from xml.etree import ElementTree
-          for file in Path('assets/stats').glob('*.svg'):
-              if ElementTree.parse(file).getroot().tag != '{http://www.w3.org/2000/svg}svg':
-                  raise ValueError(file)
-          PY
+          python3 scripts/validate-stats.py
       - name: Publish only changed cards
         run: |
           git add -- assets/stats/*.svg
@@ -32,4 +30,5 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'Refresh GitHub profile cards'
+          git pull --rebase origin main
           git push origin HEAD:main
