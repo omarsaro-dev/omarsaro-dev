@@ -4,6 +4,8 @@
   <img src="./assets/profile-light.svg" width="100%" alt="Omar Saro — AI Automation &amp; Full-Stack Web · Cairo, Egypt">
 </picture>
 
+[Visit my portfolio](https://omar-mohamed-portfolio-nine.vercel.app)
+
 ## About me
 
 I build web apps in English and Arabic with **React** and **TypeScript**.<br>
