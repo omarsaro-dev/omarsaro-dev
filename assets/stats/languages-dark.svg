@@ -1,0 +1,236 @@
+<svg
+        width="495"
+        height="165"
+        viewBox="0 0 495 165"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        role="img"
+        aria-labelledby="descId"
+      >
+        <title id="titleId"></title>
+        <desc id="descId"></desc>
+        <style>
+          .header {
+            font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
+            fill: #7EE8CD;
+
+          }
+          @supports(-moz-appearance: auto) {
+            /* Selector detects Firefox */
+            .header { font-size: 15.5px; }
+          }
+
+    @keyframes slideInAnimation {
+      from {
+        width: 0;
+      }
+      to {
+        width: calc(100%-100px);
+      }
+    }
+    @keyframes growWidthAnimation {
+      from {
+        width: 0;
+      }
+      to {
+        width: 100%;
+      }
+    }
+    .stat {
+      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #E1EBFA;
+    }
+    @supports(-moz-appearance: auto) {
+      /* Selector detects Firefox */
+      .stat { font-size:12px; }
+    }
+    .bold { font-weight: 700 }
+    .lang-name {
+      font: 400 11px "Segoe UI", Ubuntu, Sans-Serif;
+      fill: #E1EBFA;
+    }
+    .stagger { opacity: 1;
+
+    }
+    #rect-mask rect{
+
+    }
+    .lang-progress{
+
+    }
+
+
+
+      /* Animations */
+      @keyframes scaleInAnimation {
+        from {
+          transform: translate(-5px, 5px) scale(0);
+        }
+        to {
+          transform: translate(-5px, 5px) scale(1);
+        }
+      }
+      @keyframes fadeInAnimation {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+
+          * { animation-duration: 0s !important;  }
+        </style>
+
+
+
+        <rect
+          data-testid="card-bg"
+          x="0.5"
+          y="0.5"
+          rx="12"
+          height="99%"
+          stroke="#e4e2e2"
+          width="494"
+          fill="#101D30"
+          stroke-opacity="0"
+        />
+
+
+      <g
+        data-testid="card-title"
+        transform="translate(25, 35)"
+      >
+        <g transform="translate(0, 0)">
+      <text
+        x="0"
+        y="0"
+        class="header"
+        data-testid="header"
+      >Top languages</text>
+    </g>
+      </g>
+
+
+        <g
+          data-testid="main-card-body"
+          transform="translate(0, 55)"
+        >
+
+    <svg data-testid="lang-items" x="25">
+
+
+      <mask id="rect-mask">
+          <rect x="0" y="0" width="445" height="8" fill="white" rx="5"/>
+        </mask>
+
+        <rect
+          mask="url(#rect-mask)"
+          data-testid="lang-progress"
+          x="0"
+          y="0"
+          width="401.78"
+          height="8"
+          fill="#3178c6"
+        />
+
+        <rect
+          mask="url(#rect-mask)"
+          data-testid="lang-progress"
+          x="401.78"
+          y="0"
+          width="19.49"
+          height="8"
+          fill="#663399"
+        />
+
+        <rect
+          mask="url(#rect-mask)"
+          data-testid="lang-progress"
+          x="421.27"
+          y="0"
+          width="18.55"
+          height="8"
+          fill="#f1e05a"
+        />
+
+        <rect
+          mask="url(#rect-mask)"
+          data-testid="lang-progress"
+          x="429.82"
+          y="0"
+          width="17.490000000000002"
+          height="8"
+          fill="#336790"
+        />
+
+        <rect
+          mask="url(#rect-mask)"
+          data-testid="lang-progress"
+          x="437.31"
+          y="0"
+          width="17.47"
+          height="8"
+          fill="#3572A5"
+        />
+
+        <rect
+          mask="url(#rect-mask)"
+          data-testid="lang-progress"
+          x="444.78000000000003"
+          y="0"
+          width="10.22"
+          height="8"
+          fill="#e34c26"
+        />
+
+
+    <g transform="translate(0, 25)">
+      <g transform="translate(0, 0)"><g transform="translate(0, 0)">
+    <g class="stagger">
+      <circle cx="5" cy="6" r="5" fill="#3178c6" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        TypeScript 90.29%
+      </text>
+    </g>
+  </g><g transform="translate(0, 25)">
+    <g class="stagger">
+      <circle cx="5" cy="6" r="5" fill="#663399" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        CSS 4.38%
+      </text>
+    </g>
+  </g><g transform="translate(0, 50)">
+    <g class="stagger">
+      <circle cx="5" cy="6" r="5" fill="#f1e05a" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        JavaScript 1.92%
+      </text>
+    </g>
+  </g></g><g transform="translate(245, 0)"><g transform="translate(0, 0)">
+    <g class="stagger">
+      <circle cx="5" cy="6" r="5" fill="#336790" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        PLpgSQL 1.68%
+      </text>
+    </g>
+  </g><g transform="translate(0, 25)">
+    <g class="stagger">
+      <circle cx="5" cy="6" r="5" fill="#3572A5" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        Python 1.68%
+      </text>
+    </g>
+  </g><g transform="translate(0, 50)">
+    <g class="stagger">
+      <circle cx="5" cy="6" r="5" fill="#e34c26" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        HTML 0.05%
+      </text>
+    </g>
+  </g></g>
+    </g>
+
+    </svg>
+
+        </g>
+      </svg>
