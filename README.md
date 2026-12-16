@@ -1,39 +1,28 @@
-# Hi, I'm Omar Saro
+![Omar Saro — Full-stack development and AI automation in Cairo, Egypt](./assets/profile.svg)
 
-**AI automation & full-stack developer based in Egypt.** I build web apps and connect them to n8n workflows and AI agents.
+I build web apps in Arabic and English and automate the follow-up, from appointment reminders to lead scoring.
 
-## Featured projects
+I work with **TypeScript, React and Next.js** on the web, **Python, FastAPI and PostgreSQL** on the backend, and **n8n** to connect them.
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**Basma**](https://github.com/omarsaro-dev/Full_patient_system) · [Live demo](https://fullpatientsystem.vercel.app/) | Arabic dental clinic booking and dashboard with a Telegram AI assistant | React, Supabase, n8n, Gemini |
-| [**LeadFlow**](https://github.com/omarsaro-dev/lead-management-system) | Lead management API and dashboard with an n8n integration | FastAPI, SQLite, Next.js, n8n |
-| [**RenovaFlow**](https://github.com/omarsaro-dev/renovaflow) | Project, budget and customer-update management for contractors | Next.js, Prisma, PostgreSQL, NextAuth |
-| [**NOVA Renovations**](https://github.com/omarsaro-dev/nova-renovations) | Renovation company website with a lead operations dashboard | Next.js, Supabase, n8n |
-| [**Wasl Agency**](https://github.com/omarsaro-dev/Wasl) | Bilingual (EN/AR) agency website with a contact workflow | Next.js, Tailwind CSS, n8n |
-| [**Mousaa**](https://github.com/omarsaro-dev/mohamed-portiflio-mousaa) | Architecture portfolio with lead capture | Next.js, Three.js, Supabase, n8n |
+**Open to collaboration** · [LinkedIn](https://www.linkedin.com/in/omar-saro-54381936a) · [All repositories](https://github.com/omarsaro-dev?tab=repositories)
 
-## Tech stack
+## [Basma · بسمة](https://github.com/omarsaro-dev/Full_patient_system) — Dental booking in Arabic
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
+Patients can book a dental appointment on an Arabic website or through a Telegram assistant that speaks Egyptian Arabic. Both use the same Supabase database, so a slot booked in one channel is unavailable in the other.
 
-## Currently
+The assistant uses Gemini to understand the request, asks for confirmation, then calls a database function to book the slot. An n8n workflow sends reminders the day before the visit.
 
-- Building AI automation and full-stack projects
-- Learning Next.js, FastAPI, n8n and AI automation
-- Open to collaborating on automation and web projects
+**[Try Basma](https://fullpatientsystem.vercel.app/)** and choose **تجربة بدون حجز** to explore the booking flow without saving an appointment.
 
-## Connect
+[Telegram workflow](https://github.com/omarsaro-dev/Full_patient_system/blob/main/n8n/basma-clinic.workflow.json) · [Booking and reminder SQL](https://github.com/omarsaro-dev/Full_patient_system/blob/main/supabase/004_telegram_bot.sql) · [دليل الإعداد بالعربي](https://github.com/omarsaro-dev/Full_patient_system/blob/main/n8n/SETUP-ar.md)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-saro-54381936a)
+## More projects
 
-![GitHub stats](https://github-readme-stats.shion.dev/api?username=omarsaro-dev&theme=dark&show_icons=true)
+| Project | What I built | Explore |
+| --- | --- | --- |
+| [**LeadFlow**](https://github.com/omarsaro-dev/lead-management-system) | A Next.js dashboard that sends new leads to n8n for scoring and stores their priority through a FastAPI backend. | [Dashboard](https://lead-management-system-8jr9.vercel.app/) · [API docs](https://lead-management-system-phi-opal.vercel.app/docs) |
+| [**Wasl**](https://github.com/omarsaro-dev/Wasl) | An English and Arabic agency site that routes inquiries to the team and replies in the visitor’s language. | [Website](https://wasleg.vercel.app/) · [Workflow](https://github.com/omarsaro-dev/Wasl/blob/main/n8n/wasl-contact-workflow.json) |
+| [**RenovaFlow**](https://github.com/omarsaro-dev/renovaflow) | A workspace where contractors track budgets and share progress photos, and customers review changes to the job. | [Website](https://renovaflow-olive.vercel.app/) |
+| [**Moussa**](https://github.com/omarsaro-dev/mohamed-portiflio-mousaa) | An architecture portfolio that turns project inquiries into leads for the studio to follow up on. | [Portfolio](https://mohamedmousaa.vercel.app/) |
+
+You can also explore the source for my [animated portfolio](https://github.com/omarsaro-dev/My-PORTIFLIO) and [NOVA’s lead dashboard](https://github.com/omarsaro-dev/nova-renovations).
