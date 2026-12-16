@@ -1,28 +1,76 @@
-![Omar Saro — Full-stack development and AI automation in Cairo, Egypt](./assets/profile.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-light.svg">
+  <img src="./assets/profile-light.svg" width="100%" alt="Omar Saro — AI Automation &amp; Full-Stack Web · Cairo, Egypt">
+</picture>
 
-I build web apps in Arabic and English and automate the follow-up, from appointment reminders to lead scoring.
+## About me
 
-I work with **TypeScript, React and Next.js** on the web, **Python, FastAPI and PostgreSQL** on the backend, and **n8n** to connect them.
+I build web apps in English and Arabic with **React** and **TypeScript**.<br>
+I design **Supabase** databases with **PostgreSQL** policies that protect patient records.<br>
+I connect **n8n** AI agents to **Gemini** so patients can book appointments in Egyptian Arabic.
 
-**Open to collaboration** · [LinkedIn](https://www.linkedin.com/in/omar-saro-54381936a) · [All repositories](https://github.com/omarsaro-dev?tab=repositories)
+## Featured projects
 
-## [Basma · بسمة](https://github.com/omarsaro-dev/Full_patient_system) — Dental booking in Arabic
+### [Basma · بسمة](https://github.com/omarsaro-dev/Full_patient_system) — Dental clinic management
 
-Patients can book a dental appointment on an Arabic website or through a Telegram assistant that speaks Egyptian Arabic. Both use the same Supabase database, so a slot booked in one channel is unavailable in the other.
+The website and Telegram bot share one appointment calendar. A unique index in PostgreSQL prevents double bookings, even when two patients choose the same slot at once.
 
-The assistant uses Gemini to understand the request, asks for confirmation, then calls a database function to book the slot. An n8n workflow sends reminders the day before the visit.
+- **Patient website** — A React booking flow uses Supabase RPCs to list services, check availability and reserve a slot.
+- **Doctor dashboard** — Clinic staff manage appointments, patient records and visits. Supabase Row Level Security (RLS) restricts access to authorized staff.
+- **Telegram assistant** — Gemini understands Egyptian Arabic. An n8n workflow asks for confirmation before booking and sends automatic reminders the day before linked appointments.
 
-**[Try Basma](https://fullpatientsystem.vercel.app/)** and choose **تجربة بدون حجز** to explore the booking flow without saving an appointment.
+[Try Basma](https://fullpatientsystem.vercel.app/) · [Telegram workflow](https://github.com/omarsaro-dev/Full_patient_system/blob/main/n8n/basma-clinic.workflow.json) · [Booking functions](https://github.com/omarsaro-dev/Full_patient_system/blob/main/supabase/002_public_booking.sql) · [دليل الإعداد](https://github.com/omarsaro-dev/Full_patient_system/blob/main/n8n/SETUP-ar.md)
 
-[Telegram workflow](https://github.com/omarsaro-dev/Full_patient_system/blob/main/n8n/basma-clinic.workflow.json) · [Booking and reminder SQL](https://github.com/omarsaro-dev/Full_patient_system/blob/main/supabase/004_telegram_bot.sql) · [دليل الإعداد بالعربي](https://github.com/omarsaro-dev/Full_patient_system/blob/main/n8n/SETUP-ar.md)
+Choose **تجربة بدون حجز** to try the booking flow without saving an appointment.
 
-## More projects
-
-| Project | What I built | Explore |
+| Project | What it does | Tech stack |
 | --- | --- | --- |
-| [**LeadFlow**](https://github.com/omarsaro-dev/lead-management-system) | A Next.js dashboard that sends new leads to n8n for scoring and stores their priority through a FastAPI backend. | [Dashboard](https://lead-management-system-8jr9.vercel.app/) · [API docs](https://lead-management-system-phi-opal.vercel.app/docs) |
-| [**Wasl**](https://github.com/omarsaro-dev/Wasl) | An English and Arabic agency site that routes inquiries to the team and replies in the visitor’s language. | [Website](https://wasleg.vercel.app/) · [Workflow](https://github.com/omarsaro-dev/Wasl/blob/main/n8n/wasl-contact-workflow.json) |
-| [**RenovaFlow**](https://github.com/omarsaro-dev/renovaflow) | A workspace where contractors track budgets and share progress photos, and customers review changes to the job. | [Website](https://renovaflow-olive.vercel.app/) |
-| [**Moussa**](https://github.com/omarsaro-dev/mohamed-portiflio-mousaa) | An architecture portfolio that turns project inquiries into leads for the studio to follow up on. | [Portfolio](https://mohamedmousaa.vercel.app/) |
+| [**LeadFlow**](https://github.com/omarsaro-dev/lead-management-system) | Sends new leads to n8n for scoring and shows their priority in a [dashboard](https://lead-management-system-8jr9.vercel.app/). | Next.js, FastAPI, SQLite, n8n |
+| [**Wasl**](https://github.com/omarsaro-dev/Wasl) | Routes inquiries from a [bilingual website](https://wasleg.vercel.app/) to the team and replies in the visitor’s language. | Next.js, TypeScript, Tailwind CSS, n8n |
+| [**RenovaFlow**](https://github.com/omarsaro-dev/renovaflow) | Lets contractors track costs and customers review progress photos and approve changes in a [shared portal](https://renovaflow-olive.vercel.app/). | Next.js, Prisma, PostgreSQL |
+| [**Moussa**](https://github.com/omarsaro-dev/mohamed-portiflio-mousaa) | Connects an [architect’s portfolio](https://mohamedmousaa.vercel.app/) to a dashboard for tracking client inquiries. | Next.js, Three.js, Supabase, n8n |
 
-You can also explore the source for my [animated portfolio](https://github.com/omarsaro-dev/My-PORTIFLIO) and [NOVA’s lead dashboard](https://github.com/omarsaro-dev/nova-renovations).
+## Tech stack
+
+<p align="center">
+  <img src="./assets/badges/react.svg" alt="React">
+  <img src="./assets/badges/typescript.svg" alt="TypeScript">
+  <img src="./assets/badges/vite.svg" alt="Vite">
+  <img src="./assets/badges/tailwindcss.svg" alt="Tailwind CSS">
+  <br>
+  <img src="./assets/badges/supabase.svg" alt="Supabase">
+  <img src="./assets/badges/postgresql.svg" alt="PostgreSQL">
+  <img src="./assets/badges/n8n.svg" alt="n8n">
+  <img src="./assets/badges/nodedotjs.svg" alt="Node.js">
+  <img src="./assets/badges/git.svg" alt="Git">
+</p>
+
+## GitHub stats
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats/overview-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats/overview-light.svg">
+    <img width="49%" src="./assets/stats/overview-light.svg" alt="GitHub commits, pull requests, merges and reviews">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats/streak-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats/streak-light.svg">
+    <img width="49%" src="./assets/stats/streak-light.svg" alt="Total contributions, current streak and longest streak">
+  </picture>
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats/languages-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats/languages-light.svg">
+    <img src="./assets/stats/languages-light.svg" alt="Top languages by code volume in my public repositories">
+  </picture>
+</p>
+
+## Connect with me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/omar-saro-54381936a"><img src="./assets/badges/linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:omarsaro2026@gmail.com"><img src="./assets/badges/gmail.svg" alt="Email Omar Saro"></a>
+</p>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="324" viewBox="0 0 1200 324" role="img" aria-labelledby="title desc">
+  <title id="title">Omar Saro — AI Automation &amp; Full-Stack Web</title>
+  <desc id="desc">Two streams of data converge in a workflow and split into three paths.</desc>
+  <defs>
+    <radialGradient id="sky" cx="80%" cy="40%" r="71%">
+      <stop stop-color="#ddeef8"/>
+      <stop offset="1" stop-color="#f4f8fc"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#6886a3" opacity=".23"/>
+    </pattern>
+    <linearGradient id="flow" x1="0" x2="1">
+      <stop stop-color="#8494ee" stop-opacity="0"/>
+      <stop offset=".37" stop-color="#4769cd"/>
+      <stop offset=".73" stop-color="#158db3"/>
+      <stop offset="1" stop-color="#34ae93"/>
+    </linearGradient>
+    <g id="ribbon" stroke="url(#flow)" stroke-width="1.6" fill="none">
+      <path d="M535 329 C700 325 682 43 836 93 S1014 373 1240 38"/>
+      <path d="M535 324 C705 318 687 52 840 100 S1015 365 1240 44"/>
+      <path d="M535 319 C710 311 692 61 844 107 S1016 357 1240 50"/>
+      <path d="M535 314 C715 304 697 70 848 114 S1017 349 1240 56"/>
+      <path d="M535 309 C720 297 702 79 852 121 S1018 341 1240 62"/>
+    </g>
+    <g id="node">
+      <circle r="13" fill="#f4f8fc" stroke="#087469" stroke-width="2"/>
+      <circle r="5" fill="#087469"/>
+    </g>
+  </defs>
+  <rect width="1200" height="324" rx="22" fill="url(#sky)"/>
+  <rect x="575" y="12" width="608" height="300" fill="url(#grid)"/>
+  <g opacity=".65">
+    <use href="#ribbon"/>
+    <use href="#ribbon" transform="translate(0 41) scale(1 .9)"/>
+    <use href="#ribbon" transform="translate(0 82) scale(1 .8)"/>
+    <use href="#ribbon" transform="translate(0 123) scale(1 .7)"/>
+  </g>
+  <g fill="none" stroke="#087469" stroke-width="3" stroke-linecap="round">
+    <path d="M748 0 V74 H832 Q858 74 858 100 V136 M690 162 H1090 Q1120 162 1120 132 V80 H1200 M1013 162 V249 Q1013 277 1041 277 H1200"/>
+    <path d="M985 162 H1200"/>
+  </g>
+  <use href="#node" x="748" y="74"/>
+  <use href="#node" x="690" y="162"/>
+  <use href="#node" x="1013" y="162"/>
+  <use href="#node" x="1120" y="80"/>
+  <use href="#node" x="1080" y="277"/>
+  <rect x="811" y="115" width="94" height="94" rx="28" fill="#087469"/>
+  <path d="M845 146 L829 162 845 178 M871 146 L887 162 871 178 M864 139 L852 185" fill="none" stroke="#ffffff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="64" y="81" fill="#087469" font-family="Consolas, monospace" font-size="21" letter-spacing="3">CAIRO, EGYPT</text>
+    <text x="58" y="187" fill="#112841" font-size="100" font-weight="700" letter-spacing="-5">Omar Saro<tspan fill="#087469">.</tspan></text>
+    <text x="63" y="252" fill="#234665" font-size="34">AI Automation &amp; Full-Stack Web</text>
+  </g>
+</svg>
