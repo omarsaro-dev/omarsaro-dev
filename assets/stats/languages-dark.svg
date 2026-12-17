@@ -128,7 +128,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="400.85"
+          width="400.41"
           height="8"
           fill="#3178c6"
         />
@@ -136,9 +136,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="400.85"
+          x="400.41"
           y="0"
-          width="19.45"
+          width="19.42"
           height="8"
           fill="#663399"
         />
@@ -146,9 +146,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="420.3"
+          x="419.83000000000004"
           y="0"
-          width="19.57"
+          width="19.560000000000002"
           height="8"
           fill="#f1e05a"
         />
@@ -156,19 +156,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="429.87"
+          x="429.39000000000004"
           y="0"
-          width="17.47"
-          height="8"
-          fill="#336790"
-        />
-
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="437.34000000000003"
-          y="0"
-          width="17.45"
+          width="17.93"
           height="8"
           fill="#3572A5"
         />
@@ -176,7 +166,17 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="444.79"
+          x="437.32000000000005"
+          y="0"
+          width="17.46"
+          height="8"
+          fill="#336790"
+        />
+
+        <rect
+          mask="url(#rect-mask)"
+          data-testid="lang-progress"
+          x="444.78000000000003"
           y="0"
           width="10.22"
           height="8"
@@ -189,14 +189,14 @@
     <g class="stagger">
       <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript 90.08%
+        TypeScript 89.98%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger">
       <circle cx="5" cy="6" r="5" fill="#663399" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        CSS 4.37%
+        CSS 4.36%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
@@ -208,16 +208,16 @@
     </g>
   </g></g><g transform="translate(245, 0)"><g transform="translate(0, 0)">
     <g class="stagger">
-      <circle cx="5" cy="6" r="5" fill="#336790" />
+      <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        PLpgSQL 1.68%
+        Python 1.78%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger">
-      <circle cx="5" cy="6" r="5" fill="#3572A5" />
+      <circle cx="5" cy="6" r="5" fill="#336790" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Python 1.67%
+        PLpgSQL 1.68%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
